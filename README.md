@@ -26,3 +26,4 @@ OR
 > shellspy --port 9999
 shellspy is running remotely on port 9999
 ```
+<!-- goldfinger e2e test -->
